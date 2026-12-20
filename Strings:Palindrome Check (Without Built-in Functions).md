@@ -12,9 +12,20 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+```python
+s = "google"
 
-Add code here
+rev = s[::-1]
+
+if s == rev:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
+```    
 
 ## Output
-
+```text
+Not a Palindrome
+```
 ## Result
+Thus, the Python program to check whether the string "google" is a palindrome using string slicing was successfully executed and the expected output was obtained.
